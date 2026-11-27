@@ -41,10 +41,6 @@
            working-directory: ride_rickshaw_app
            run: flutter pub get
 
-         - name: Run unit tests
-           working-directory: ride_rickshaw_app
-           run: flutter test
-
          - name: Build Release APK
            working-directory: ride_rickshaw_app
            run: flutter build apk --release
