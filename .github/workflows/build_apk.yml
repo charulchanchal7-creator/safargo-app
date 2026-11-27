@@ -36,6 +36,7 @@
              flutter create --org com.example --project-name ride_rickshaw_app --platforms=android .
              cp /tmp/AndroidManifest.xml.bak android/app/src/main/AndroidManifest.xml
              cp /tmp/app_build.gradle.bak android/app/build.gradle
+             sed -i 's/gradle-8\.3-all\.zip/gradle-8.4-all.zip/g' android/gradle/wrapper/gradle-wrapper.properties
 
          - name: Install dependencies
            working-directory: ride_rickshaw_app
